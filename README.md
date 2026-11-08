@@ -41,6 +41,8 @@
    💡 Experimenting with programming language design and development.
 </div>
 
+---
+
 <div align="center">
    <h3>🚀 Featured Project</h3>
 </div>
@@ -69,7 +71,7 @@
 </div>
 
 <div align="center">
-  <h5>About Epholang</h5>
+  <h4>About Epholang</h4>
 </div>
 
 <div align="center">
@@ -104,7 +106,7 @@
 
 <div align="center">
   <blockquote>
-    <h3>Thanks for visiting my profile!</h3>
+    <h3>Thanks for visiting!</h3>
     <p>Exploring ideas. Building projects. Learning by doing.</p>
   </blockquote>
   <strong>— Quote</strong>
