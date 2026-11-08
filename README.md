@@ -55,9 +55,7 @@
   <a href="https://github.com/ItsMeQuote/epholang">
     <img src="https://img.shields.io/badge/Epholang-Explore%20Repository-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Epholang Repository" />
   </a>
-
-  <br>
-
+  <br><br>
   <a href="https://github.com/ItsMeQuote/epholang/releases">
     <img src="https://img.shields.io/badge/Version-0.2.0%20Alpha-blue" alt="Version" />
   </a>
