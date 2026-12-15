@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "login": "ItsMeQuote",
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "streak",
+    "stats"
+  ],
+  "hero": {
+    "greeting": "It's me,",
+    "name": "Quote",
+    "subtitle": "Exploring software & technologies.",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "code_xml",
+        "label": "Python • Go • Rust"
+      },
+      {
+        "icon": "language",
+        "label": "JS • TS"
+      },
+      {
+        "icon": "auto_awesome_mosaic",
+        "label": "HTML • CSS"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "search",
+        "label": "Exploring useful software, configurations, and technologies."
+      },
+      {
+        "icon": "build",
+        "label": "Building local and web-based projects to test ideas and reinforce my knowledge."
+      },
+      {
+        "icon": "folder_code",
+        "label": "Analyzing codebases to understand architecture, implementation, and design."
+      },
+      {
+        "icon": "lightbulb_2",
+        "label": "Experimenting with programming language design and development. "
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:go",
+            "label": "Go"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          }
+        ]
+      },
+      {
+        "title": "Web",
+        "items": [
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:astro",
+            "label": "Astro"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "terminal",
+            "label": "PowerShell"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:githubpages",
+            "label": "GitHub Pages"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "epholang",
+      "python-style-documents"
+    ],
+    "overrides": {
+      "python-style-documents": {
+        "icon": "menu_book",
+        "text": "Independent rules and philosophy of writing Python code."
+      },
+      "epholang": {
+        "icon": "hexagon",
+        "text": "An experimental programming language that values explicitness, readability, and strict static checking."
+      }
+    },
+    "empty": "(No description provided)",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/ItsMeQuote"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/1370100416473464884"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Visit profile",
+        "url": "https://github.com/ItsMeQuote",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/ItsMeQuote?tab=repositories",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
