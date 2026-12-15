@@ -1,0 +1,256 @@
+{
+ "key": "e81a110c",
+ "stars": 2,
+ "contributions": 218,
+ "repos": 8,
+ "followers": 0,
+ "languages": [
+  [
+   "Rust",
+   233638
+  ],
+  [
+   "TypeScript",
+   31991
+  ],
+  [
+   "Astro",
+   31677
+  ],
+  [
+   "JavaScript",
+   24939
+  ],
+  [
+   "HTML",
+   21019
+  ],
+  [
+   "CSS",
+   13512
+  ],
+  [
+   "Python",
+   3934
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 2,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 15,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "epholang",
+   "url": "https://github.com/ItsMeQuote/epholang",
+   "text": "An experimental statically checked programming language.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "language",
+    "new-programming-language",
+    "programming",
+    "programming-language",
+    "static-typing",
+    "epholang",
+    "interpreter",
+    "visual-studio-code",
+    "vscode-extension",
+    "mit-license"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "python-style-documents",
+   "url": "https://github.com/ItsMeQuote/python-style-documents",
+   "text": "Independent rules and philosophy of writing Python code.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "docs",
+    "documentation",
+    "guide",
+    "minimalism",
+    "mit-license",
+    "philosophy",
+    "python",
+    "python-3",
+    "python-docs",
+    "python-documentation"
+   ]
+  },
+  {
+   "name": "epholang",
+   "url": "https://github.com/ItsMeQuote/epholang",
+   "text": "An experimental statically checked programming language.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "language",
+    "new-programming-language",
+    "programming",
+    "programming-language",
+    "static-typing",
+    "epholang",
+    "interpreter",
+    "visual-studio-code",
+    "vscode-extension",
+    "mit-license"
+   ]
+  },
+  {
+   "name": "winget-pkgs",
+   "url": "https://github.com/ItsMeQuote/winget-pkgs",
+   "text": "The Microsoft community Windows Package Manager manifest repository",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "rps-go",
+   "url": "https://github.com/ItsMeQuote/rps-go",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "rps-browser",
+   "url": "https://github.com/ItsMeQuote/rps-browser",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "quote-connect",
+   "url": "https://github.com/ItsMeQuote/quote-connect",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "rock-paper-scissors",
+   "url": "https://github.com/ItsMeQuote/rock-paper-scissors",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ItsMeQuote",
+   "url": "https://github.com/ItsMeQuote/ItsMeQuote",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
