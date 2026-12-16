@@ -1,5 +1,5 @@
 {
- "key": "e81a110c",
+ "key": "31536819",
  "stars": 2,
  "contributions": 218,
  "repos": 8,
@@ -123,9 +123,13 @@
    {
     "c": 1,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -154,6 +158,26 @@
     "visual-studio-code",
     "vscode-extension",
     "mit-license"
+   ]
+  },
+  {
+   "name": "python-style-documents",
+   "url": "https://github.com/ItsMeQuote/python-style-documents",
+   "text": "Independent rules and philosophy of writing Python code.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "docs",
+    "documentation",
+    "guide",
+    "minimalism",
+    "mit-license",
+    "philosophy",
+    "python",
+    "python-3",
+    "python-docs",
+    "python-documentation"
    ]
   }
  ],
