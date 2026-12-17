@@ -9,17 +9,18 @@
   "order": [
     "hero",
     "socials",
-    "about",
-    "stack",
     "projects",
-    "stats",
-    "streak",
+    "stack",
     "wave",
-    "buttons"
+    "buttons",
+    "about",
+    "stats",
+    "streak"
   ],
   "hidden": [
-    "streak",
-    "stats"
+    "about",
+    "stats",
+    "streak"
   ],
   "hero": {
     "greeting": "It's me,",
@@ -139,7 +140,8 @@
     "source": "manual",
     "repos": [
       "epholang",
-      "python-style-documents"
+      "python-style-documents",
+      "rsv"
     ],
     "overrides": {
       "python-style-documents": {
@@ -149,6 +151,10 @@
       "epholang": {
         "icon": "hexagon",
         "text": "An experimental programming language that values explicitness, readability, and strict static checking."
+      },
+      "rsv": {
+        "text": "Versioning that gives the developer a choice.",
+        "icon": "conversion_path"
       }
     },
     "empty": "(No description provided)",
