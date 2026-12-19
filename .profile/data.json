@@ -1,8 +1,8 @@
 {
- "key": "f86de67a",
+ "key": "a5d33723",
  "stars": 3,
- "contributions": 224,
- "repos": 9,
+ "contributions": 183,
+ "repos": 5,
  "followers": 0,
  "languages": [
   [
@@ -22,16 +22,8 @@
    24939
   ],
   [
-   "HTML",
-   21019
-  ],
-  [
    "CSS",
    13512
-  ],
-  [
-   "Python",
-   3934
   ]
  ],
  "days": [
@@ -259,42 +251,6 @@
    "fork": true,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "rps-go",
-   "url": "https://github.com/ItsMeQuote/rps-go",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Go",
-   "topics": []
-  },
-  {
-   "name": "rps-browser",
-   "url": "https://github.com/ItsMeQuote/rps-browser",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "quote-connect",
-   "url": "https://github.com/ItsMeQuote/quote-connect",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "rock-paper-scissors",
-   "url": "https://github.com/ItsMeQuote/rock-paper-scissors",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
