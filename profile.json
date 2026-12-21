@@ -2,23 +2,22 @@
   "version": 1,
   "login": "ItsMeQuote",
   "seed": "#4285F4",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
-    "projects",
-    "stack",
-    "wave",
-    "buttons",
     "about",
+    "stack",
+    "projects",
     "stats",
-    "streak"
+    "streak",
+    "wave",
+    "buttons"
   ],
   "hidden": [
-    "about",
     "stats",
     "streak"
   ],
@@ -30,37 +29,33 @@
     "avatarShape": "pill",
     "chips": [
       {
-        "icon": "code_xml",
-        "label": "Python • Go • Rust"
+        "icon": "language",
+        "label": "English"
       },
       {
         "icon": "language",
-        "label": "JS • TS"
-      },
-      {
-        "icon": "auto_awesome_mosaic",
-        "label": "HTML • CSS"
+        "label": "Russian"
       }
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "About",
     "items": [
       {
         "icon": "search",
         "label": "Exploring useful software, configurations, and technologies."
       },
       {
-        "icon": "build",
+        "icon": "edit_line",
         "label": "Building local and web-based projects to test ideas and reinforce my knowledge."
       },
       {
-        "icon": "folder_code",
+        "icon": "visibility",
         "label": "Analyzing codebases to understand architecture, implementation, and design."
       },
       {
         "icon": "lightbulb_2",
-        "label": "Experimenting with programming language design and development. "
+        "label": "Experimenting with programming language design and development."
       }
     ]
   },
@@ -89,11 +84,7 @@
         "items": [
           {
             "icon": "brand:html5",
-            "label": "HTML"
-          },
-          {
-            "icon": "brand:css",
-            "label": "CSS"
+            "label": "HTML & CSS"
           },
           {
             "icon": "brand:javascript",
@@ -131,6 +122,10 @@
           {
             "icon": "brand:githubpages",
             "label": "GitHub Pages"
+          },
+          {
+            "icon": "drag_indicator",
+            "label": "Other stuff"
           }
         ]
       }
@@ -140,24 +135,18 @@
     "source": "manual",
     "repos": [
       "epholang",
-      "python-style-documents",
-      "rsv"
+      "python-style-documents"
     ],
     "overrides": {
-      "python-style-documents": {
-        "icon": "menu_book",
-        "text": "Independent rules and philosophy of writing Python code."
-      },
       "epholang": {
-        "icon": "hexagon",
-        "text": "An experimental programming language that values explicitness, readability, and strict static checking."
+        "icon": "hexagon"
       },
-      "rsv": {
-        "text": "Versioning that gives the developer a choice.",
-        "icon": "conversion_path"
+      "python-style-documents": {
+        "text": "An independent set of principles and rules for writing and organizing Python code. ",
+        "icon": "menu_book"
       }
     },
-    "empty": "(No description provided)",
+    "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
@@ -185,7 +174,7 @@
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/users/1370100416473464884"
+        "url": "https://discord.com/users/1582665095182422018"
       }
     ],
     "variant": "chip",
@@ -195,8 +184,8 @@
   "buttons": {
     "items": [
       {
-        "icon": "language",
-        "label": "Visit profile",
+        "icon": "brand:github",
+        "label": "My GitHub profile",
         "url": "https://github.com/ItsMeQuote",
         "style": "filled"
       },
