@@ -1,25 +1,25 @@
 {
- "key": "abe22e04",
+ "key": "26dae689",
  "stars": 3,
- "contributions": 220,
+ "contributions": 221,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
    "Rust",
-   233638
-  ],
-  [
-   "TypeScript",
-   31991
+   271514
   ],
   [
    "Astro",
-   31677
+   33508
+  ],
+  [
+   "TypeScript",
+   32796
   ],
   [
    "JavaScript",
-   24939
+   28418
   ],
   [
    "CSS",
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 19,
+    "c": 20,
     "day": 1,
     "today": true
    },
@@ -157,7 +157,7 @@
     "interpreter",
     "visual-studio-code",
     "vscode-extension",
-    "mit-license"
+    "open-source"
    ]
   },
   {
@@ -228,7 +228,7 @@
     "interpreter",
     "visual-studio-code",
     "vscode-extension",
-    "mit-license"
+    "open-source"
    ]
   },
   {
